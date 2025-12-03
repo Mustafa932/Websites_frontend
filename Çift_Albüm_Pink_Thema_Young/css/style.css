@@ -1,0 +1,220 @@
+/* :root içinde renk paletimizi tanımlayarak daha sonra kolayca değiştirebiliriz */
+:root {
+    --bg-color: #fdfaf6; /* Hafif kırık beyaz */
+    --text-color: #4a4a4a; /* Koyu gri yazı */
+    --primary-color: #d4a5a5; /* Soft pembe */
+    --secondary-color: #8b7b8b; /* Mürdüm tonu */
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Raleway', sans-serif;
+}
+
+/* Genel Sayfa Ayarları */
+body {
+    background-color: var(--bg-color);
+    font-family: var(--font-body);
+    color: var(--text-color);
+    min-height: 100vh;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+    position: relative; 
+    overflow-x: hidden; /* Yatay kaydırmayı engeller */
+}
+
+/* Defterin Ana Konteyneri */
+.notebook-container {
+    background-color: #ffffff;
+    width: 100%;
+    max-width: 800px;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+    text-align: center;
+    position: relative;
+    z-index: 10; 
+    margin: 50px auto;
+}
+
+/* Mektup Sayfası Stilleri */
+#letter-page {
+    animation: fadeIn 1s ease-in-out;
+}
+
+.letter-title {
+    font-family: var(--font-heading);
+    font-size: 2.5em;
+    color: var(--secondary-color);
+    font-style: italic;
+}
+
+.letter-text {
+    font-size: 1.1em;
+    line-height: 1.8;
+    max-width: 600px;
+    margin: 20px auto 40px;
+}
+
+/* Buton Stilleri */
+button {
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 25px;
+    font-family: var(--font-body);
+    font-size: 1em;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+    margin-top: 15px;
+}
+
+button:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-2px);
+}
+
+/* Albüm Sayfası Stilleri */
+.page-content {
+    margin-bottom: 30px;
+    animation: fadeIn 0.7s; /* Sayfa geçiş animasyonu */
+}
+
+.photo-container img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+#album-date {
+    font-size: 1em;
+    color: var(--secondary-color);
+    font-weight: bold;
+    margin: 0;
+}
+
+#album-description {
+    font-size: 1.2em;
+    font-style: italic;
+    margin-top: 10px;
+}
+
+/* Navigasyon Butonları */
+.navigation-buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 20px;
+}
+
+/* Yardımcı Sınıflar */
+.hidden {
+    display: none;
+}
+
+/* Genel İçerik Animasyonu */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* *** ARKA PLAN KALPLER İÇİN KODLAR *** */
+.animated-object {
+    position: absolute; 
+    bottom: -100px; 
+    animation: floatUp 15s infinite ease-in; 
+    pointer-events: none; 
+    opacity: 0;
+    font-size: 20px; 
+    color: var(--primary-color);
+    text-shadow: 0 0 5px rgba(0, 0, 0, 0.1);
+}
+
+.animated-object:nth-child(2n) {
+    animation-duration: 18s;
+    transform: scale(0.8);
+}
+.animated-object:nth-child(3n) {
+    animation-duration: 12s;
+    transform: scale(1.2);
+}
+.animated-object:nth-child(5n) {
+    animation-duration: 20s;
+    transform: scale(0.9);
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+    10% {
+        opacity: 0.8;
+    }
+    90% {
+        opacity: 0.8;
+    }
+    100% {
+        transform: translateY(-1200px) rotate(30deg);
+        opacity: 0;
+    }
+}
+
+/* *** ZAMAN TÜNELİ STİLİ *** */
+#timeline-container {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Noktalar arasındaki boşluk */
+    margin-top: 30px;
+}
+
+.timeline-item {
+    width: 12px;
+    height: 12px;
+    background-color: #ccc;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.timeline-item:hover {
+    background-color: var(--secondary-color);
+    transform: scale(1.2);
+}
+
+.timeline-item.active {
+    background-color: var(--primary-color);
+    transform: scale(1.4);
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+/* Müzik Butonu Stilleri */
+.music-button {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 100;
+    width: 50px;
+    height: 50px;
+    padding: 0;
+    border-radius: 50%;
+    font-size: 24px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(212, 165, 165, 0.8); /* Yarı şeffaf pembe */
+    color: white;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: background-color 0.3s ease;
+}
+
+.music-button:hover {
+    background-color: var(--primary-color);
+}

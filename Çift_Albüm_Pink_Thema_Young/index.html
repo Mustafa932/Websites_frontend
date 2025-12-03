@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>♥ Bizim Hikayemiz ♥</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital@1&family=Raleway:wght@300;400&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="notebook-container">
+        <div id="letter-page">
+            <h1 class="letter-title">Canım Sevgilime,</h1>
+            <p class="letter-text">
+                Bu dijital defterin sayfalarını çevirmeye başlamadan önce bil istedim... Seninle geçen her an, hayatımın en değerli anısı. Gözlerindeki o parıltıyı ilk gördüğüm günden beri, her günüm seninle anlam kazandı. Bu sayfalar, bizim küçük dünyamızın, kahkahalarımızın ve sonsuz sevgimizin bir yansıması. Her bir fotoğraf, kalbime kazınmış bir anın kanıtı. Seni çok seviyorum.
+            </p>
+            <button id="start-button">Hikayemize Başla</button>
+        </div>
+
+        <div id="album-page" class="hidden">
+            <div class="page-content">
+                <div class="photo-container">
+                    <img id="album-image" src="" alt="Anı Fotoğrafı">
+                </div>
+                <div class="text-container">
+                    <p id="album-date"></p>
+                    <p id="album-description"></p>
+                </div>
+            </div>
+
+            <div class="navigation-buttons">
+                <button id="prev-button">Önceki Sayfa</button>
+                <button id="next-button">Sonraki Sayfa</button>
+            </div>
+            <div id="timeline-container"></div>
+            <button id="back-to-letter-button">Mektuba Geri Dön</button>
+        </div>
+    </div>
+
+    <audio id="background-music" src="audio/music.mp3" autoplay loop></audio>
+    <button id="music-toggle-button" class="music-button">🎶</button>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
