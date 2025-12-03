@@ -1,0 +1,136 @@
+/* Genel */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body {
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(to bottom, #fffafc, #fff);
+  color: #333;
+}
+h1, h2 {
+  font-family: "Great Vibes", cursive;
+  color: #c96b85;
+  text-align: center;
+  margin-bottom: 25px;
+}
+h1 { font-size: 72px; }
+h2 { font-size: 42px; }
+
+/* Hero */
+.hero {
+  position: relative;
+  height: 100vh;
+  background: url("assets/img/couple1.jpg") center/cover no-repeat;
+  display: flex; justify-content: center; align-items: center;
+}
+.hero .overlay {
+  position: absolute; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.45);
+}
+.hero-text {
+  position: relative; color: #fff; text-align: center;
+  animation: fadeIn 2s ease-in-out;
+}
+.hero-text p { font-size: 24px; margin-top: 10px; }
+.btn {
+  display: inline-block; margin-top: 20px; padding: 14px 32px;
+  background: linear-gradient(45deg, #c96b85, #e0b485);
+  color: #fff; text-decoration: none; border-radius: 30px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.3); transition: 0.3s;
+}
+.btn:hover { transform: scale(1.05); }
+
+/* About */
+.about { padding: 60px 20px; text-align: center; max-width: 700px; margin: auto; }
+
+/* Timeline */
+.timeline { padding: 60px 20px; text-align: center; }
+.timeline-container {
+  display: flex; justify-content: center; gap: 40px; flex-wrap: wrap;
+}
+.timeline-item {
+  background: #fff; padding: 20px; border-radius: 15px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-size: 18px; min-width: 150px;
+}
+.timeline-item span {
+  display: block; font-weight: bold; color: #c96b85; margin-bottom: 8px;
+}
+
+/* Gallery Masonry */
+.gallery { padding: 60px 20px; }
+.gallery .grid {
+  column-count: 3;
+  column-gap: 20px;
+}
+.gallery .card {
+  display: inline-block;
+  margin-bottom: 20px;
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.2);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.gallery .card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 15px;
+}
+.gallery .card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .gallery .grid { column-count: 2; }
+}
+@media (max-width: 600px) {
+  .gallery .grid { column-count: 1; }
+}
+
+/* Video */
+.video { padding: 60px 20px; text-align: center; }
+.video video {
+  max-width: 90%; border-radius: 20px; box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+}
+
+/* Guestbook */
+.guestbook { padding: 60px 20px; text-align: center; }
+#guestbook-form { max-width: 500px; margin: auto; display: flex; flex-direction: column; gap: 15px; }
+#guestbook-form input, #guestbook-form textarea {
+  padding: 12px; border: 1px solid #ccc; border-radius: 10px; font-size: 16px;
+}
+#guestbook-form button {
+  padding: 12px; border: none; border-radius: 10px;
+  background: #c96b85; color: #fff; font-size: 16px; cursor: pointer;
+}
+#guestbook-form button:hover { background: #a44f68; }
+#messages { margin-top: 20px; max-width: 600px; margin-inline: auto; text-align: left; }
+.message { background: #fff; padding: 12px; border-radius: 10px; margin-bottom: 10px; box-shadow: 0 2px 8px rgba(0,0,0,0.1); }
+
+/* Footer */
+.contact { padding: 40px; background: #c96b85; color: #fff; text-align: center; }
+
+/* Lightbox */
+.lightbox {
+  display: none; position: fixed; z-index: 1000; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(0,0,0,0.9); align-items: center; justify-content: center;
+}
+.lightbox-content {
+  max-width: 80%; max-height: 80%; border-radius: 10px; box-shadow: 0 0 20px rgba(255,255,255,0.2);
+}
+.close {
+  position: absolute; top: 20px; right: 30px; color: #fff; font-size: 40px; cursor: pointer;
+}
+.nav {
+  position: absolute; top: 50%; font-size: 50px; color: #fff; cursor: pointer; user-select: none;
+}
+.prev { left: 40px; }
+.next { right: 40px; }
+
+/* Animasyon */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(30px); }
+  to { opacity: 1; transform: translateY(0); }
+}

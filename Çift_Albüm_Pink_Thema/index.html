@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Elif & Murat - Wedding Album</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;500&display=swap" rel="stylesheet">
+</head>
+<body>
+  
+  <!-- Hero -->
+  <section class="hero">
+    <div class="overlay"></div>
+    <div class="hero-text">
+      <h1>Elif ❤️ Murat</h1>
+      <p>Birlikte geçirdiğimiz en güzel anlara hoş geldiniz</p>
+      <a href="#gallery" class="btn scroll-btn">Albümü Gör</a>
+    </div>
+  </section>
+
+  <!-- Hakkımızda -->
+  <section class="about">
+    <h2>Biz Kimiz?</h2>
+    <p>Birlikte çıktığımız bu yolculukta, her anımızı ölümsüzleştirmek istedik. İşte bizim hikayemizden kareler...</p>
+  </section>
+
+  <!-- Timeline -->
+  <section class="timeline">
+    <h2>Bizim Hikayemiz</h2>
+    <div class="timeline-container">
+      <div class="timeline-item"><span>2019</span> Tanıştık 💫</div>
+      <div class="timeline-item"><span>2021</span> Nişan 💍</div>
+      <div class="timeline-item"><span>2024</span> Düğün 💒</div>
+    </div>
+  </section>
+
+  <!-- Galeri -->
+  <section id="gallery" class="gallery">
+    <h2>Albüm</h2>
+    <div class="grid">
+      <div class="card"><img src="assets/img/couple1.jpg" loading="lazy" alt=""></div>
+      <div class="card"><img src="assets/img/couple2.jpg" loading="lazy" alt=""></div>
+      <div class="card"><img src="assets/img/couple3.jpg" loading="lazy" alt=""></div>
+      <div class="card"><img src="assets/img/couple4.jpg" loading="lazy" alt=""></div>
+      <div class="card"><img src="assets/img/couple5.jpg" loading="lazy" alt=""></div>
+      <div class="card"><img src="assets/img/couple6.jpg" loading="lazy" alt=""></div>
+    </div>
+  </section>
+
+  <!-- Video -->
+  <section class="video">
+    <h2>Özel Anımız</h2>
+    <video controls>
+      <source src="assets/video/wedding.mp4" type="video/mp4">
+    </video>
+  </section>
+
+  <!-- Guestbook -->
+  <section class="guestbook">
+    <h2>Misafir Defteri</h2>
+    <form id="guestbook-form">
+      <input type="text" id="name" placeholder="Adınız" required>
+      <textarea id="message" placeholder="Mesajınız" required></textarea>
+      <button type="submit">Gönder</button>
+    </form>
+    <div id="messages"></div>
+  </section>
+
+  <!-- Footer -->
+  <section class="contact">
+    <h2>Bizimle İletişime Geçin</h2>
+    <p>Fotoğraf Stüdyosu © 2025 | Tüm Hakları Saklıdır</p>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-content" id="lightbox-img">
+    <div class="nav prev">&#10094;</div>
+    <div class="nav next">&#10095;</div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
